@@ -1,0 +1,173 @@
+{
+  "note": "Photos in this folder: all CC0 1.0 / public domain (Wikimedia Commons). The people in the story are fictional; their portraits are CC0 stock photos of adults.",
+  "photos": [
+    {
+      "file": "avatar-maya.jpg",
+      "figma": "avatar/maya",
+      "title": "Smiling woman pink shirt (cropped)",
+      "creator": "Joshua McKnight",
+      "page": "https://commons.wikimedia.org/wiki/File:Smiling_woman_pink_shirt_(cropped).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-elena.jpg",
+      "figma": "avatar/elena",
+      "title": "Smiling in a cornfield (Unsplash)",
+      "creator": "Allef Vinicius (unsplash.com/@seteales)",
+      "page": "https://commons.wikimedia.org/wiki/File:Smiling_in_a_cornfield_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-jordan.jpg",
+      "figma": "avatar/jordan",
+      "title": "Reading in Atlanta (Unsplash).jpg",
+      "creator": "Tamarcus Brown tamarcusbrown",
+      "page": "https://commons.wikimedia.org/wiki/File:Reading_in_Atlanta_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-rider-1.jpg",
+      "figma": "avatar/rider-1",
+      "title": "Woman in cardigan.jpg",
+      "creator": "Christina Morillo",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_in_cardigan.jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-rider-2.jpg",
+      "figma": "avatar/rider-2",
+      "title": "Smiling businessman on a phone (Unsplash).jpg",
+      "creator": "rawpixel.com rawpixel",
+      "page": "https://commons.wikimedia.org/wiki/File:Smiling_businessman_on_a_phone_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-rider-3.jpg",
+      "figma": "avatar/rider-3",
+      "title": "Young woman in Brazil sitting on steps (cropped).jpg",
+      "creator": "Derived from work by Ana Paula Lima",
+      "page": "https://commons.wikimedia.org/wiki/File:Young_woman_in_Brazil_sitting_on_steps_(cropped).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-reviewer-1.jpg",
+      "figma": "avatar/reviewer-1",
+      "title": "Woman wearing gray and black plunge sleeveless top.jpg",
+      "creator": "Christina Morillo",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_wearing_gray_and_black_plunge_sleeveless_top.jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "avatar-reviewer-2.jpg",
+      "figma": "avatar/reviewer-2",
+      "title": "Happy Worker (Unsplash).jpg",
+      "creator": "Aaron Burden aaronburden",
+      "page": "https://commons.wikimedia.org/wiki/File:Happy_Worker_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "file": "photo-seattle-downtown-dusk.jpg",
+      "figma": "photo/seattle-downtown-dusk",
+      "title": "Downtown Seattle skyline (Unsplash).jpg",
+      "creator": "Josh Swift (unsplash.com/@jswift)",
+      "page": "https://commons.wikimedia.org/wiki/File:Downtown_Seattle_skyline_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "photo-rainy-street.jpg",
+      "figma": "photo/rainy-street",
+      "title": "Umbrella California St rain (Unsplash).jpg",
+      "creator": "Todd Diemer todd_diemer",
+      "page": "https://commons.wikimedia.org/wiki/File:Umbrella_California_St_rain_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        474
+      ]
+    },
+    {
+      "file": "photo-lakeline-studio.jpg",
+      "figma": "photo/lakeline-studio",
+      "title": "Glass building corner (Unsplash).jpg",
+      "creator": "Jonathan Simcoe jdsimcoe",
+      "page": "https://commons.wikimedia.org/wiki/File:Glass_building_corner_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        533
+      ]
+    },
+    {
+      "file": "photo-back-seat.jpg",
+      "figma": "photo/back-seat",
+      "title": "1970 AMC Rebel \"The Machine\" muscle car in RWB at 2021 Potomac Ramblers meet 14of14.jpg",
+      "creator": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia.",
+      "page": "https://commons.wikimedia.org/wiki/File:1970_AMC_Rebel_%22The_Machine%22_muscle_car_in_RWB_at_2021_Potomac_Ramblers_meet_14of14.jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        480
+      ]
+    },
+    {
+      "file": "photo-rainy-windshield.jpg",
+      "figma": "photo/rainy-windshield",
+      "title": "Cars through rainy windshield (Unsplash).jpg",
+      "creator": "Nadine Shaabana nadineshaabana",
+      "page": "https://commons.wikimedia.org/wiki/File:Cars_through_rainy_windshield_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        721
+      ]
+    },
+    {
+      "file": "photo-traveler-suitcase.jpg",
+      "figma": "photo/traveler-suitcase",
+      "title": "Embarking on an adventure (Unsplash).jpg",
+      "creator": "Mantas Hesthaven mantashesthaven",
+      "page": "https://commons.wikimedia.org/wiki/File:Embarking_on_an_adventure_(Unsplash).jpg",
+      "license": "CC0 1.0 (public domain dedication)",
+      "size": [
+        800,
+        572
+      ]
+    }
+  ]
+}
